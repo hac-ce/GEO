@@ -2,6 +2,31 @@
 
 维护品牌和监测问题，提交任务采集模型回答，查看品牌在回答中是否出现、出现了哪些别名，以及不同问题下的回答记录。采集任务在后台执行，页面可以查询进度、查看结果和统计。
 
+## 界面预览
+
+截图来自本地运行页面，使用演示账号和示例品牌；采集回答为离线模拟数据，统计数值仅用于展示页面。
+
+**数据概览**
+
+![GEO 数据概览](assets/screenshots/overview.png)
+
+<details>
+<summary>查看品牌管理、采集任务和回答详情</summary>
+
+**品牌与监测问题**
+
+![品牌与监测问题](assets/screenshots/brands.png)
+
+**采集任务**
+
+![采集任务列表](assets/screenshots/tasks.png)
+
+**回答详情**
+
+![采集回答详情](assets/screenshots/answer-detail.png)
+
+</details>
+
 ## 项目流程
 
 ### 从问题到统计结果
